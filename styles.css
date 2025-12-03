@@ -1,0 +1,18 @@
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo{
+    display: flex;
+    width: 5rem;
+    height: 5rem;
+    border: 1px solid black;
+    border-radius: 50%;
+    align-items: center;    /*vertical center*/
+    justify-content: center; /*horizontal center*/
+    font-size: 3rem;
+}
+
